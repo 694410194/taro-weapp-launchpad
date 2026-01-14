@@ -63,7 +63,7 @@
   ],
   "devDependencies": {
     "@unocss/webpack": "^66.5.10",
-    "@babel/core": "^7.24.4",
+    "@babel/core": "^7.28.6",
     "@babel/plugin-transform-class-properties": "7.25.9",
     "@babel/preset-react": "^7.24.1",
     "@commitlint/cli": "^19.8.1",
